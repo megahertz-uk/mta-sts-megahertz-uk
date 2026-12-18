@@ -1,0 +1,5 @@
+version: STSv1
+mode: testing
+mx: cloud11.spamtitan.com
+mx: cloud12.spamtitan.com
+max_age: 86400
